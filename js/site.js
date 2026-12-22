@@ -1,136 +1,73 @@
 // Prometeo — interacciones
 (function () {
-  // Nav: fondo al scrollear
-  var nav = document.getElementById('nav');
-  function onScroll() {
-    nav.classList.toggle('scrolled', window.scrollY > 24);
-  }
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-
   // Menú móvil
   var burger = document.getElementById('navBurger');
   var links = document.getElementById('navLinks');
+  function setMenu(open) {
+    links.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+  }
   burger.addEventListener('click', function () {
-    links.classList.toggle('open');
+    setMenu(!links.classList.contains('open'));
   });
   links.addEventListener('click', function (e) {
-    if (e.target.tagName === 'A') links.classList.remove('open');
+    if (e.target.tagName === 'A') setMenu(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && links.classList.contains('open')) {
+      setMenu(false);
+      burger.focus();
+    }
   });
 
-  // Aparición al scrollear — IO con respaldo por scroll (nunca dejar contenido oculto)
-  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  document.getElementById('anio').textContent = new Date().getFullYear();
 
-  function revealCheck() {
-    var vh = window.innerHeight || document.documentElement.clientHeight;
-    revealEls = revealEls.filter(function (el) {
-      if (el.getBoundingClientRect().top < vh - 40) {
-        el.classList.add('in');
-        return false;
+  // Reloj del día: el sol avanza con el scroll y se marca la hora visible
+  var dia = document.getElementById('soluciones');
+  var horas = Array.prototype.slice.call(dia.querySelectorAll('.reloj a'));
+  var tramos = horas.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  var pendiente = false;
+  function moverSol() {
+    pendiente = false;
+    var linea = 140;
+    var actual = 0;
+    var avance = 0;
+    tramos.forEach(function (tramo, i) {
+      var r = tramo.getBoundingClientRect();
+      if (r.top <= linea) {
+        actual = i;
+        avance = Math.min((linea - r.top) / r.height, 1);
       }
-      return true;
+    });
+    var puntos = horas.map(function (a) { var b = a.getBoundingClientRect(); return b.left + b.width / 2; });
+    var siguiente = actual + 1 < puntos.length ? puntos[actual + 1] : puntos[actual];
+    dia.style.setProperty('--sol', (puntos[actual] + (siguiente - puntos[actual]) * avance) + 'px');
+    horas.forEach(function (a, i) {
+      if (i === actual) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
     });
   }
-
-  var revealTimer = null;
-  function onRevealScroll() {
-    if (!revealEls.length) return;
-    revealCheck();
-    if (revealTimer) return;
-    revealTimer = setTimeout(function () {
-      revealTimer = null;
-      revealCheck();
-    }, 120);
+  function pedirSol() {
+    if (pendiente) return;
+    pendiente = true;
+    window.requestAnimationFrame(moverSol);
   }
-  window.addEventListener('scroll', onRevealScroll, { passive: true });
-  window.addEventListener('resize', onRevealScroll, { passive: true });
+  window.addEventListener('scroll', pedirSol, { passive: true });
+  window.addEventListener('resize', pedirSol, { passive: true });
+  moverSol();
 
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) {
-          en.target.classList.add('in');
-          io.unobserve(en.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    revealEls.forEach(function (el) { io.observe(el); });
-  }
+  // Ventas por hora (miles de pesos, de 8 a 20 hs): suman los $ 402.000 del título
+  var ventas = [12, 18, 24, 31, 46, 58, 22, 14, 19, 33, 47, 52, 26];
+  document.getElementById('barras').innerHTML = ventas.map(function (v, i) {
+    var hora = i + 8;
+    return '<i style="height:' + Math.round(v / 58 * 100) + '%"' + (v === 58 ? ' class="pico"' : '') + '>' +
+      (hora % 4 === 0 || v === 58 ? '<small>' + hora + '</small>' : '') + '</i>';
+  }).join('');
 
-  // Chequeo inicial (lo visible aparece sin necesidad de scroll ni IO)
-  revealCheck();
-  setTimeout(revealCheck, 400);
-
-  // Pasarela continua: scroll nativo para conservar gestos táctiles y teclado.
-  var marquee = document.getElementById('clientsMarquee');
-  if (marquee) {
-    var track = marquee.querySelector('.cases-grid');
-    var originals = Array.prototype.slice.call(track.children);
-    var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-    var hovered = false;
-    var touching = false;
-    var resumeAt = 0;
-    var previousTime = 0;
-    var position = 0;
-    var firstCopy = null;
-
-    /** Mantiene una sola lista accesible y respeta la preferencia de movimiento. */
-    function configureMarquee() {
-      track.querySelectorAll('[data-copy]').forEach(function (copy) { copy.remove(); });
-      firstCopy = null;
-      if (!motion.matches) {
-        originals.forEach(function (card) {
-          var copy = card.cloneNode(true);
-          copy.setAttribute('data-copy', '');
-          copy.setAttribute('aria-hidden', 'true');
-          copy.querySelectorAll('a').forEach(function (link) { link.tabIndex = -1; });
-          track.appendChild(copy);
-          if (!firstCopy) firstCopy = copy;
-        });
-      }
-      marquee.scrollLeft = 0;
-      position = 0;
-    }
-    marquee.addEventListener('mouseenter', function () { hovered = true; });
-    marquee.addEventListener('mouseleave', function () { hovered = false; });
-    var lastSet = -1;
-    /** Pausa mientras el dedo está apoyado. */
-    function holdStart() { touching = true; }
-    function holdEnd() { touching = false; resumeAt = performance.now() + 2000; }
-    marquee.addEventListener('touchstart', holdStart, { passive: true });
-    marquee.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'touch') holdStart(); });
-    window.addEventListener('touchend', holdEnd, { passive: true });
-    window.addEventListener('touchcancel', holdEnd, { passive: true });
-    window.addEventListener('pointerup', function (e) { if (e.pointerType !== 'touch') holdEnd(); });
-    // Cualquier movimiento que no hizo la animación (dedo, inercia, trackpad, teclado)
-    // corre la pausa: así no retoma en plena inercia y no "rebota".
-    marquee.addEventListener('scroll', function () {
-      if (Math.abs(marquee.scrollLeft - lastSet) > 2) resumeAt = performance.now() + 2000;
-    }, { passive: true });
-    marquee.addEventListener('wheel', function () { resumeAt = performance.now() + 2000; }, { passive: true });
-    motion.addEventListener('change', configureMarquee);
-    configureMarquee();
-
-    /** Avanza a velocidad constante y empalma la copia con la primera tarjeta. */
-    function animateMarquee(time) {
-      var delta = previousTime ? Math.min(time - previousTime, 50) : 0;
-      previousTime = time;
-      var bounds = marquee.getBoundingClientRect();
-      var visible = bounds.bottom > 0 && bounds.top < window.innerHeight;
-      if (firstCopy && visible && !document.hidden && !hovered && !touching &&
-          !marquee.contains(document.activeElement) && time > resumeAt) {
-        var loopWidth = firstCopy.offsetLeft - originals[0].offsetLeft;
-        position += delta * 0.028;
-        if (loopWidth > 0) position %= loopWidth;
-        marquee.scrollLeft = position;
-        lastSet = marquee.scrollLeft;
-      } else {
-        position = marquee.scrollLeft;
-      }
-      window.requestAnimationFrame(animateMarquee);
-    }
-    window.requestAnimationFrame(animateMarquee);
-  }
+  // Las persianas de la portada suben y bajan al tocarlas
+  document.querySelectorAll('.portada .local').forEach(function (local) {
+    local.addEventListener('click', function () { local.classList.toggle('cerrado'); });
+  });
 
   // Botones de cada solución: preseleccionan el interés en el formulario
   var interes = document.getElementById('f-interes');
