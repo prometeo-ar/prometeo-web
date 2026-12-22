@@ -14,9 +14,9 @@
 <meta property="og:image" content="https://prometeo.com.ar/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Prometeo — Tecnología para hacer crecer tu negocio">
+<meta property="og:image:alt" content="Una cuadra de comercios abriendo a la mañana: desde que levantás la persiana hasta que cerrás la caja">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#171210">
+<meta name="theme-color" content="#F76707">
 <link rel="canonical" href="https://prometeo.com.ar/">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="assets/prometeo-mark.svg" type="image/svg+xml">
@@ -24,284 +24,380 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Prometeo","url":"https://prometeo.com.ar/","logo":"https://prometeo.com.ar/assets/apple-touch-icon.png","description":"Prometeo ERP, software a medida, campañas de marketing y CobraYa. Un solo equipo, en español y a tu lado.","areaServed":"AR"}
 </script>
-<script>document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/sections.css">
 </head>
 <body>
 
 <header class="nav" id="nav">
-  <div class="container nav-inner">
-    <a class="logo" href="#inicio">
-      <img src="assets/prometeo-mark.svg" alt="Prometeo">
-      <span>Prometeo</span>
-    </a>
+  <div class="ancho nav-in">
+    <a class="logo" href="#inicio"><img src="assets/prometeo-mark.svg" alt="" width="38" height="38"><span>Prometeo</span></a>
     <nav class="nav-links" id="navLinks">
       <a href="#soluciones">Soluciones</a>
       <a href="#cobraya">CobraYa</a>
       <a href="#casos">Clientes</a>
       <a href="#nosotros">Nosotros</a>
       <a href="https://manuales.prometeo.com.ar" target="_blank" rel="noopener">Manuales</a>
-      <a href="#contacto" class="btn btn-fire">Hablemos</a>
+      <a href="#contacto" class="btn">Hablemos</a>
     </nav>
-    <button class="nav-burger" id="navBurger" type="button" aria-label="Menú" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
+    <button class="nav-burger" id="navBurger" type="button" aria-label="Menú" aria-controls="navLinks" aria-expanded="false"><span></span><span></span></button>
   </div>
 </header>
 
-<!-- ============ HERO ============ -->
-<section class="hero" id="inicio">
-  <div class="hex-field"></div>
-  <div class="hero-orb orb-a"></div>
-  <div class="hero-orb orb-b"></div>
-  <div class="container hero-grid">
-    <div>
-      <p class="pill"><span class="dot"></span> Software · Marketing · Automatización</p>
-      <h1>La tecnología que tu negocio necesita para <em>crecer</em>.</h1>
-      <p class="lede">Sistemas de gestión, software a medida, campañas que venden y apps propias como CobraYa. Un solo equipo argentino que entiende tu negocio y se queda a tu lado.</p>
-      <div class="hero-actions">
-        <a href="#contacto" class="btn btn-fire btn-lg">Contanos tu proyecto</a>
-        <a href="#soluciones" class="btn btn-ghost-dark btn-lg">Ver soluciones</a>
+<main>
+<!-- ============ PORTADA ============ -->
+<section class="portada" id="inicio">
+  <div class="ancho portada-in">
+    <h1>Desde que levantás la persiana hasta que cerrás la caja.</h1>
+    <div class="portada-txt">
+      <p>Sistema de gestión, software a medida y campañas que venden. Un solo equipo argentino que entiende tu negocio y se queda a tu lado.</p>
+      <div class="botones">
+        <a href="#contacto" class="btn btn-g">Contanos tu proyecto</a>
+        <a href="#soluciones" class="btn btn-g btn-borde">Ver un día con Prometeo</a>
       </div>
-      <div class="hero-meta">
-        <div class="m"><b>+40</b><small>proyectos implementados</small></div>
-        <div class="m"><b>7</b><small>soluciones integradas</small></div>
-        <div class="m"><b>24 hs</b><small>tiempo de respuesta</small></div>
-      </div>
-    </div>
-    <div class="hero-visual" aria-hidden="true">
-      <div class="hero-glow"></div>
-      <img class="hero-logo" src="assets/prometeo-mark.svg" alt="">
-      <div class="float-card fc-1"><span class="fc-ico fire">↗</span><div><b>Campaña enviada</b><small>aperturas en tiempo real</small></div></div>
-      <div class="float-card fc-2"><span class="fc-ico cyan">✓</span><div><b>Cobro registrado</b><small>CobraYa · cuota 4 de 12</small></div></div>
-      <div class="float-card fc-3"><span class="fc-ico fire">⚡</span><div><b>Stock sincronizado</b><small>Prometeo ERP ↔ tienda online</small></div></div>
     </div>
   </div>
+  <svg class="calle" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="listones" width="20" height="9" patternUnits="userSpaceOnUse"><rect y="7" width="20" height="2" fill="#1C1410" opacity=".26"/></pattern>
+      <pattern id="baldosas" width="28" height="14" patternUnits="userSpaceOnUse"><path d="M0 0H28M0 0V14" stroke="#1C1410" stroke-opacity=".14" stroke-width="1.5" fill="none"/></pattern>
+      <pattern id="toldo1" width="36" height="40" patternUnits="userSpaceOnUse" x="60"><rect width="36" height="40" fill="#FFF6EA"/><rect width="18" height="40" fill="#C2410C"/></pattern>
+      <pattern id="toldo2" width="40" height="40" patternUnits="userSpaceOnUse" x="1222"><rect width="40" height="40" fill="#FFF6EA"/><rect width="20" height="40" fill="#0C8599"/></pattern>
+      <clipPath id="a1"><rect x="85" y="236" width="200" height="126"/></clipPath>
+      <clipPath id="a2"><rect x="335" y="214" width="280" height="148"/></clipPath>
+      <clipPath id="a3"><rect x="665" y="222" width="240" height="140"/></clipPath>
+      <clipPath id="a4"><rect x="955" y="206" width="230" height="156"/></clipPath>
+      <clipPath id="a5"><rect x="1235" y="240" width="280" height="122"/></clipPath>
+    </defs>
+    <g id="calle">
+      <circle class="astro" cx="1080" cy="150" r="150" fill="var(--astro)"/>
+      <path fill="var(--fondo)" d="M0 420V190h70v-50h110v40h90V96h120v70h80v-36h130v52h100V70h110v90h90v-30h120v50h110V84h130v80h90v-40h110v60h140v236z"/>
+      <path d="M-10 74C200 128 330 128 640 62S1240 130 1610 60M-10 90C220 142 340 142 640 76S1250 146 1610 78" stroke="var(--linea)" stroke-width="2" fill="none"/>
+  
+      <!-- Kiosco -->
+      <g class="local">
+        <rect x="60" y="140" width="250" height="222" fill="var(--f1)"/><rect x="52" y="132" width="266" height="12" fill="var(--f1b)"/>
+        <path d="M96 132v-34h46v34z" fill="var(--tanque)"/><path d="M90 98h58l-8-12h-42z" fill="var(--tanque-2)"/>
+        <text x="185" y="190" class="cartel" fill="var(--c1)">Kiosco</text>
+        <rect x="85" y="236" width="200" height="126" fill="var(--luz)"/>
+        <path d="M85 276h200" stroke="#8A4B1F" stroke-width="5"/>
+        <g fill="#F76707"><rect x="94" y="254" width="16" height="20"/><rect x="146" y="250" width="12" height="24"/><rect x="232" y="256" width="20" height="18"/></g>
+        <g fill="#0C8599"><rect x="114" y="248" width="12" height="26"/><rect x="164" y="256" width="18" height="18"/><rect x="258" y="250" width="14" height="24"/></g>
+        <g fill="#1C1410"><rect x="130" y="258" width="12" height="16"/><rect x="190" y="252" width="14" height="22"/><rect x="210" y="258" width="16" height="16"/></g>
+        <path d="M150 362v-46c0-16 10-24 24-24s24 8 24 24v46z" fill="#0C8599"/><circle cx="174" cy="280" r="13" fill="#A9683C"/><path d="M160 279c0-19 28-19 28 0-8-7-20-7-28 0z" fill="#1C1410"/>
+        <rect x="85" y="324" width="200" height="38" fill="#8A4B1F"/><rect x="85" y="320" width="200" height="7" fill="#5E3010"/>
+        <path d="M216 300h34v20h-34z" fill="#1C1410"/><path d="M219 303h28v13h-28z" fill="#66D9E8"/>
+        <g clip-path="url(#a1)"><g class="persiana"><rect x="85" y="236" width="200" height="126" fill="var(--chapa)"/><rect x="85" y="236" width="200" height="126" fill="url(#listones)"/><rect x="85" y="354" width="200" height="8" fill="var(--chapa-3)"/></g></g>
+        <path d="M72 206h226l14 34H58z" fill="url(#toldo1)"/><path d="M72 206h226l14 34H58z" fill="var(--velo)"/><path d="M58 240h254v7H58z" fill="#8F2E08"/>
+      </g>
+  
+      <!-- Ferretería -->
+      <g class="local">
+        <rect x="310" y="104" width="330" height="258" fill="var(--f2)"/><path d="M310 104h330v-12H310zM330 92l0-16h290v16z" fill="var(--f2b)"/>
+        <rect x="335" y="140" width="280" height="52" fill="var(--f2b)"/><text x="475" y="176" class="cartel" fill="var(--c2)">Ferretería</text>
+        <rect x="335" y="214" width="280" height="148" fill="var(--luz)"/>
+        <rect x="350" y="228" width="190" height="84" fill="#F2B56B"/>
+        <g fill="none" stroke="#1C1410" stroke-width="6" stroke-linecap="round"><path d="M374 292v-42M390 300l22-46M516 292v-44"/></g>
+        <path d="M360 240h30v14h-30z" fill="#1C1410"/><path d="M404 258c-9-10 2-22 12-18l-4 9 8 5 7-6c4 12-10 20-18 13z" fill="#1C1410"/>
+        <path d="M438 246l54 10v20l-54 6z" fill="#7C8A8F"/><path d="M432 240h14v46h-14z" fill="#C2410C"/><path d="M438 282l6 5 6-6 6 5 6-6 6 4 6-5 6 4 6-5 6 3v-5z" fill="#7C8A8F"/>
+        <path d="M506 236h20v18h-20z" fill="#F76707"/>
+        <path d="M352 326h34l-5 36h-24zM396 326h34l-5 36h-24z" fill="#F76707"/><path d="M440 326h34l-5 36h-24z" fill="#0C8599"/><path d="M350 322h38v6h-38zM394 322h38v6h-38zM438 322h38v6h-38z" fill="#1C1410"/>
+        <g stroke="#8A4B1F" stroke-width="6" fill="none"><path d="M560 362l14-134M600 362l-14-134M563 336h34M566 308h28M569 280h22M572 254h16"/></g>
+        <g clip-path="url(#a2)"><g class="persiana"><rect x="335" y="214" width="280" height="148" fill="var(--chapa)"/><rect x="335" y="214" width="280" height="148" fill="url(#listones)"/><rect x="335" y="354" width="280" height="8" fill="var(--chapa-3)"/></g></g>
+        <rect x="327" y="202" width="296" height="16" fill="var(--chapa-3)"/>
+      </g>
+  
+      <!-- Moda -->
+      <g class="local">
+        <rect x="640" y="128" width="290" height="234" fill="var(--f3)"/><rect x="640" y="118" width="290" height="12" fill="var(--f3b)"/>
+        <text x="785" y="184" class="cartel fino" fill="var(--c3)">Moda</text>
+        <rect x="665" y="222" width="240" height="140" fill="var(--luz)"/>
+        <path d="M680 246h148" stroke="#1C1410" stroke-width="5" stroke-linecap="round"/>
+        <path d="M694 246l-14 14 8 10 6-5v44h30v-44l6 5 8-10-14-14z" fill="#F76707"/><path d="M738 246l-14 14 8 10 6-5v52h30v-52l6 5 8-10-14-14z" fill="#22B8CF"/><path d="M782 246l-14 14 8 10 6-5v38h30v-38l6 5 8-10-14-14z" fill="#1C1410"/>
+        <path d="M848 256c0-8 20-8 20 0l3 22-5 12 20 58h-56l20-58-5-12z" fill="#C2410C"/><circle cx="858" cy="240" r="10" fill="#E9C7A2"/><path d="M856 348h5v14h-5z" fill="#1C1410"/>
+        <path d="M680 330h134v32H680z" fill="#F2B56B"/><path d="M692 318h34v12h-34zM734 314h30v16h-30z" fill="#FFF6EA"/><path d="M772 320h30v10h-30z" fill="#0C8599"/>
+        <g clip-path="url(#a3)"><g class="persiana"><rect x="665" y="222" width="240" height="140" fill="var(--chapa)"/><rect x="665" y="222" width="240" height="140" fill="url(#listones)"/><rect x="665" y="354" width="240" height="8" fill="var(--chapa-3)"/></g></g>
+        <rect x="657" y="210" width="256" height="16" fill="var(--chapa-3)"/>
+      </g>
+  
+      <!-- Bazar -->
+      <g class="local">
+        <rect x="930" y="96" width="280" height="266" fill="var(--f4)"/><rect x="922" y="86" width="296" height="12" fill="var(--f4b)"/>
+        <path d="M1120 86V52h46v34z" fill="var(--tanque)"/><path d="M1114 52h58l-8-12h-42z" fill="var(--tanque-2)"/>
+        <text x="1070" y="160" class="cartel" fill="var(--c4)">Bazar</text>
+        <rect x="955" y="206" width="230" height="156" fill="var(--luz)"/>
+        <path d="M955 262h230M955 314h230" stroke="#8A4B1F" stroke-width="5"/>
+        <path d="M970 236h34v24h-34zM964 238h8v6h-8zM1002 238h8v6h-8zM978 230h18v6h-18z" fill="#C2410C"/>
+        <path d="M1024 260c-9-14-5-22 0-30h14c5 8 9 16 0 30z" fill="#0C8599"/><path d="M1062 260c-12-26 28-26 16 0zM1084 244l14-9 3 5-14 10z" fill="#7C8A8F"/><path d="M1062 238c0-12 16-12 16 0" stroke="#1C1410" stroke-width="3" fill="none"/>
+        <path d="M1124 260c-14-8-12-22-4-26h22c8 4 10 18-4 26z" fill="#5E3010"/><path d="M1138 236l12-18" stroke="#7C8A8F" stroke-width="4" stroke-linecap="round"/>
+        <g fill="#F76707"><circle cx="984" cy="296" r="16"/></g><circle cx="984" cy="296" r="9" fill="#FFF6EA"/><circle cx="1022" cy="296" r="16" fill="#22B8CF"/><circle cx="1022" cy="296" r="9" fill="#FFF6EA"/>
+        <path d="M1052 284h24v28h-24zM1082 290h20v22h-20zM1108 280h26v32h-26z" fill="#1C1410"/><path d="M1146 312l4-34h18l4 34z" fill="#C2410C"/>
+        <path d="M972 362v-32h46v32zM1030 362v-24h40v24z" fill="#F2B56B"/><path d="M1084 362c-10-20-4-30 4-34h30c8 4 14 14 4 34z" fill="#0C8599"/><path d="M1140 362v-30h34v30z" fill="#F76707"/>
+        <g clip-path="url(#a4)"><g class="persiana"><rect x="955" y="206" width="230" height="156" fill="var(--chapa)"/><rect x="955" y="206" width="230" height="156" fill="url(#listones)"/><rect x="955" y="354" width="230" height="8" fill="var(--chapa-3)"/></g></g>
+        <rect x="947" y="194" width="246" height="16" fill="var(--chapa-3)"/>
+      </g>
+  
+      <!-- Almacén -->
+      <g class="local">
+        <rect x="1210" y="136" width="330" height="226" fill="var(--f5)"/><rect x="1202" y="126" width="346" height="12" fill="var(--f5b)"/>
+        <text x="1375" y="190" class="cartel" fill="var(--c5)">Almacén</text>
+        <rect x="1235" y="240" width="280" height="122" fill="var(--luz)"/>
+        <path d="M1250 246v14M1276 246v20M1302 246v12" stroke="#1C1410" stroke-width="2"/><rect x="1244" y="258" width="12" height="38" rx="6" fill="#8F2E08"/><rect x="1270" y="264" width="12" height="34" rx="6" fill="#C2410C"/><path d="M1294 258h16c6 12 4 30-8 34-12-4-14-22-8-34z" fill="#8F2E08"/>
+        <path d="M1400 280h115" stroke="#8A4B1F" stroke-width="5"/><g fill="#F76707"><rect x="1408" y="258" width="16" height="20"/><rect x="1470" y="254" width="14" height="24"/></g><g fill="#0C8599"><rect x="1430" y="254" width="14" height="24"/><rect x="1490" y="260" width="18" height="18"/></g><rect x="1450" y="260" width="14" height="18" fill="#1C1410"/>
+        <path d="M1334 362v-42c0-16 10-24 24-24s24 8 24 24v42z" fill="#F76707"/><circle cx="1358" cy="284" r="13" fill="#D9A273"/><path d="M1344 288c-4-24 32-24 28 0-3-9-7-12-14-12s-11 3-14 12z" fill="#7C8A8F"/><circle cx="1358" cy="268" r="6" fill="#7C8A8F"/>
+        <rect x="1235" y="326" width="280" height="36" fill="#5E3010"/><rect x="1235" y="321" width="280" height="7" fill="#3A1D09"/>
+        <path d="M1424 321l6-16h32l6 16z" fill="#7C8A8F"/><path d="M1418 298h56v7h-56z" fill="#1C1410"/><path d="M1290 300h34v21h-34z" fill="#1C1410"/><path d="M1293 303h28v14h-28z" fill="#66D9E8"/>
+        <g clip-path="url(#a5)"><g class="persiana"><rect x="1235" y="240" width="280" height="122" fill="var(--chapa)"/><rect x="1235" y="240" width="280" height="122" fill="url(#listones)"/><rect x="1235" y="354" width="280" height="8" fill="var(--chapa-3)"/></g></g>
+        <path d="M1222 208h306l14 36h-334z" fill="url(#toldo2)"/><path d="M1222 208h306l14 36h-334z" fill="var(--velo)"/><path d="M1208 244h334v7h-334z" fill="#075B69"/>
+      </g>
+  
+      <path d="M0 200h60v162H0zM1540 176h60v186h-60z" fill="var(--f0)"/>
+      <rect y="362" width="1600" height="58" fill="var(--vereda)"/><rect y="362" width="1600" height="46" fill="url(#baldosas)"/><rect y="408" width="1600" height="12" fill="var(--cordon)"/>
+  
+      <!-- Farol -->
+      <path class="haz" d="M643 176l-120 190h260z" fill="#FFD9A0"/>
+      <path d="M638 390V176h10v214zM628 390h30v8h-30z" fill="var(--poste)"/><path d="M622 176h42l-8-22h-26z" fill="var(--poste)"/><path d="M628 176h30v7h-30z" fill="var(--foco)"/>
+  
+      <!-- Bicicleta de reparto -->
+      <g fill="none" stroke="var(--poste)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="958" cy="378" r="21"/><circle cx="1030" cy="378" r="21"/><path d="M958 378l22-36h36l-24 36zM992 378l-15-42M1030 378l-16-44h10M970 335h14"/></g>
+      <path d="M1010 310h40v24h-40z" fill="#F76707"/><path d="M1010 318h40M1024 310v24M1037 310v24" stroke="#8F2E08" stroke-width="2"/>
+    </g>
+  </svg>
 </section>
 
-<!-- ============ FRANJA DE CONFIANZA ============ -->
-<div class="trust-strip">
-  <div class="container trust-inner">
-    <span>Trabajamos con</span>
-    <b>Prometeo ERP</b><i></i><b>Mercado Pago</b><i></i><b>ARCA</b><i></i><b>WhatsApp</b><i></i><b>Tiendas online</b>
-  </div>
+<div class="asfalto">
+  <dl class="ancho datos">
+    <div><dt>proyectos implementados</dt><dd>+40</dd></div>
+    <div><dt>soluciones que trabajan juntas</dt><dd>7</dd></div>
+    <div><dt>tiempo de respuesta</dt><dd>24 hs</dd></div>
+    <div class="con"><dt>Conectado con</dt><dd>Mercado Pago, ARCA, WhatsApp y tiendas online</dd></div>
+  </dl>
 </div>
 
-<!-- ============ SOLUCIONES (bento) ============ -->
-<section class="section" id="soluciones">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="kicker">Soluciones</p>
-      <h2>Todo lo que tu empresa necesita, en un solo lugar.</h2>
-      <p class="sub">Elegí por dónde empezar. Cada solución funciona sola, y juntas multiplican el resultado.</p>
+<!-- ============ UN DÍA ============ -->
+<div class="dia" id="soluciones">
+  <nav class="reloj" aria-label="Horas del día">
+    <div class="ancho reloj-in">
+      <a href="#h8">8:00</a><a href="#h10">10:30</a><a href="#h13">13:00</a><a href="#cobraya">17:00</a><a href="#h20">20:30</a><a href="#h21">21:15</a>
     </div>
+    <i class="sol" aria-hidden="true"></i>
+  </nav>
 
-    <div class="bento">
-      <article class="tile tile-lg tile-odoo reveal">
-        <div class="tile-ico"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="14" height="14" rx="2"/><path d="M3 8h14M8 8v9"/></svg></div>
-        <p class="tile-tag">Sistema de gestión</p>
-        <h3>Implementación de Prometeo ERP</h3>
-        <p>Ventas, stock, compras, facturación electrónica y contabilidad en un solo sistema. Lo ponemos en marcha, migramos tus datos y capacitamos a tu equipo.</p>
-        <ul class="ticks">
-          <li>Punto de venta y facturación ARCA</li>
-          <li>Migraciones de versión sin perder datos</li>
-          <li>Soporte en español con respuesta en 24 hs</li>
-        </ul>
-        <a class="tile-link" href="#contacto" data-interes="Implementar o mejorar Prometeo ERP">Quiero Prometeo ERP →</a>
-      </article>
-
-      <article class="tile tile-mkt reveal">
-        <div class="tile-ico"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8v4l9 4V4z"/><path d="M12 7c2 0 3 1.3 3 3s-1 3-3 3M6 12v4"/></svg></div>
-        <p class="tile-tag">Marketing</p>
-        <h3>Campañas que venden</h3>
-        <p>Email marketing y WhatsApp con tu propia base de clientes: segmentación, diseño de piezas y métricas de apertura y clics.</p>
-        <a class="tile-link" href="#contacto" data-interes="Campañas de marketing">Lanzar una campaña →</a>
-      </article>
-
-      <article class="tile tile-dev reveal">
-        <div class="tile-ico"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 4 3 10l4 6M13 4l4 6-4 6"/></svg></div>
-        <p class="tile-tag">A medida</p>
-        <h3>Software para tu negocio</h3>
-        <p>Apps web y móviles hechas para tu forma de trabajar, no al revés. Si tu proceso es único, tu software también.</p>
-        <a class="tile-link" href="#contacto" data-interes="Software a medida">Contar mi idea →</a>
-      </article>
-
-      <article class="tile reveal">
-        <div class="tile-ico cyan"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 2 4 11h5l-1 7 7-9h-5z"/></svg></div>
-        <h3>Automatizaciones y bots</h3>
-        <p>Avisos de pago por WhatsApp, recordatorios, reportes que llegan solos. Menos tareas repetitivas, más tiempo para vender.</p>
-      </article>
-
-      <article class="tile reveal">
-        <div class="tile-ico cyan"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17V9M8 17V4M13 17v-6M18 17H2"/></svg></div>
-        <h3>Tableros y reportes</h3>
-        <p>Tus números del día en una pantalla: ventas, márgenes, stock, deudores. Decisiones con datos, no con intuición.</p>
-      </article>
-
-      <article class="tile reveal">
-        <div class="tile-ico cyan"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="5" cy="10" r="2.5"/><circle cx="15" cy="4.5" r="2.5"/><circle cx="15" cy="15.5" r="2.5"/><path d="M7.2 8.9l5.6-3.2M7.2 11.1l5.6 3.2"/></svg></div>
-        <h3>Integraciones</h3>
-        <p>Mercado Pago, bancos, ARCA, tiendas online y logística conectados entre sí. Se acabó cargar dos veces lo mismo.</p>
-      </article>
-      <article class="tile reveal">
-        <div class="tile-ico cyan"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 2 3 6v5c0 4 3.5 6.5 7 7 3.5-.5 7-3 7-7V6z"/></svg></div>
-        <h3>Soporte y mantenimiento</h3>
-        <p>Mesa de ayuda en español, monitoreo, backups y mejoras continuas. Tu sistema siempre funcionando.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PRODUCTO: COBRAYA ============ -->
-<section class="section product" id="cobraya">
-  <div class="hex-field"></div>
-  <div class="container product-grid">
-    <div class="reveal">
-      <p class="kicker cool">Producto Prometeo</p>
-      <h2>CobraYa: vendé y cobrá en cuotas <em>desde el celular</em>.</h2>
-      <p class="sub">La app para fábricas y comercios que venden a plazos con vendedores y cobradores en la calle. Cada venta, cada cuota y cada rendición, en tiempo real.</p>
-      <ul class="feature-list">
-        <li><span><b>Venta en la calle.</b> El vendedor carga cliente, producto y plan de cuotas en un minuto.</span></li>
-        <li><span><b>Agenda de cobro.</b> El cobrador ve a quién visitar hoy y registra el pago al instante.</span></li>
-        <li><span><b>Rendiciones claras.</b> Lo cobrado contra lo entregado, con diferencias a la vista.</span></li>
-        <li><span><b>Mora bajo control.</b> Clientes atrasados, antecedentes y tablero con indicadores.</span></li>
-      </ul>
-      <div class="hero-actions">
-        <a href="#contacto" class="btn btn-fire btn-lg" data-interes="CobraYa">Pedir una demo de CobraYa</a>
+  <section class="hora h8" id="h8">
+    <div class="ancho hora-in">
+      <div class="hora-txt">
+        <p class="reloj-n">8:00</p>
+        <h2>Levantás la persiana y abrís la caja.</h2>
+        <p>Contás el efectivo, abrís el turno y listo. Cada persona entra con su usuario y ve solo lo que le toca.</p>
+        <a class="enlace" href="https://manuales.prometeo.com.ar/pos/abrir-caja.pdf" target="_blank" rel="noopener">Mirá cómo se abre la caja (PDF)</a>
       </div>
+      <figure class="pantalla">
+        <div class="p-cab"><b>Apertura de caja</b><span>Turno mañana</span></div>
+        <table>
+          <thead><tr><th>Billete</th><th>Cantidad</th><th>Total</th></tr></thead>
+          <tbody>
+            <tr><td>$ 10.000</td><td>1</td><td>$ 10.000</td></tr>
+            <tr><td>$ 1.000</td><td>3</td><td>$ 3.000</td></tr>
+            <tr><td>$ 500</td><td>2</td><td>$ 1.000</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="2">Efectivo inicial</td><td>$ 14.000</td></tr></tfoot>
+        </table>
+        <div class="p-boton">Abrir caja</div>
+      </figure>
     </div>
+  </section>
 
-    <div class="phone-wrap reveal" aria-hidden="true">
-      <div class="phone">
-        <div class="phone-notch"></div>
-        <div class="phone-screen">
-          <div class="ps-head">
-            <small>Hoy · 12 visitas</small>
-            <b>Mi agenda</b>
-          </div>
-          <div class="ps-kpi">
-            <div><small>Cobrado</small><b>$ 184.500</b></div>
-            <div><small>Pendiente</small><b>$ 62.000</b></div>
-          </div>
-          <div class="ps-row"><span class="av">RM</span><div><b>Rosa Medina</b><small>Cuota 4 de 12</small></div><span class="chip ok">Pagó</span></div>
-          <div class="ps-row"><span class="av">JF</span><div><b>Julio Ferreyra</b><small>Cuota 7 de 10</small></div><span class="chip today">Hoy</span></div>
-          <div class="ps-row"><span class="av">MS</span><div><b>Marta Sosa</b><small>Cuota 2 de 6</small></div><span class="chip late">12 días</span></div>
-          <div class="ps-btn">Registrar cobro</div>
+  <section class="hora h10" id="h10">
+    <div class="ancho hora-in">
+      <div class="hora-txt">
+        <p class="reloj-n">10:30</p>
+        <h2>Llega la mercadería y el stock se actualiza solo.</h2>
+        <p>Cargás la compra con su fecha de vencimiento, buscás productos con la cámara del celular y mandás lo que falta a la otra sucursal.</p>
+        <a class="enlace" href="https://manuales.prometeo.com.ar/stock/vencimientos.pdf" target="_blank" rel="noopener">Mirá el control de vencimientos (PDF)</a>
+      </div>
+      <figure class="pantalla">
+        <div class="p-cab"><b>Compra recibida</b><span class="ok">Ingresada al stock</span></div>
+        <table>
+          <thead><tr><th>Producto</th><th>Cant.</th><th>Vence</th></tr></thead>
+          <tbody>
+            <tr><td>Galletitas dulces</td><td>24</td><td>20/03</td></tr>
+            <tr><td>Yerba 1 kg</td><td>30</td><td>15/11</td></tr>
+            <tr class="ojo"><td>Yogur bebible</td><td>18</td><td>En 9 días</td></tr>
+          </tbody>
+        </table>
+        <div class="viaje"><b>Casa central</b><i></i><b>Sucursal Centro</b><span>12 unidades en camino</span></div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="hora h13" id="h13">
+    <div class="ancho hora-in">
+      <div class="hora-txt">
+        <p class="reloj-n">13:00</p>
+        <h2>Se llena el local y la fila avanza.</h2>
+        <p>La caja aplica las promociones sola, cobra en efectivo, tarjeta o Mercado Pago y emite la factura electrónica de ARCA.</p>
+        <a class="enlace" href="https://manuales.prometeo.com.ar/pos/vender.pdf" target="_blank" rel="noopener">Mirá cómo se cobra (PDF)</a>
+      </div>
+      <figure class="cobro">
+        <div class="ticket">
+          <p><span>Gaseosa 1,5 L</span><span>$ 4.500</span></p>
+          <p><span>Papas fritas</span><span>$ 1.200</span></p>
+          <p class="promo"><span>Combo gaseosa + papas</span><span>−$ 700</span></p>
+          <p class="total"><span>Total</span><b>$ 5.000</b></p>
+          <p><span>Efectivo</span><span>$ 10.000</span></p>
+          <p><span>Vuelto</span><span>$ 5.000</span></p>
+        </div>
+        <ul class="medios"><li class="si">Efectivo</li><li>Tarjeta</li><li>Mercado Pago</li><li>Cuenta corriente</li></ul>
+      </figure>
+    </div>
+  </section>
+
+  <section class="hora h17" id="cobraya">
+    <div class="ancho hora-in">
+      <div class="hora-txt">
+        <p class="reloj-n">17:00</p>
+        <h2>CobraYa: vendé y cobrá en cuotas desde el celular.</h2>
+        <p>Nuestra app para fábricas y comercios que venden a plazos con vendedores y cobradores en la calle.</p>
+        <ul class="lista">
+          <li><b>Venta en la calle.</b> Cliente, producto y plan de cuotas en un minuto.</li>
+          <li><b>Agenda de cobro.</b> El cobrador ve a quién visitar hoy y registra el pago al instante.</li>
+          <li><b>Rendiciones claras.</b> Lo cobrado contra lo entregado, con diferencias a la vista.</li>
+          <li><b>Mora bajo control.</b> Clientes atrasados, antecedentes y tablero con indicadores.</li>
+        </ul>
+        <a href="#contacto" class="btn btn-g" data-interes="CobraYa">Pedir una demo de CobraYa</a>
+      </div>
+      <div class="telefono" aria-hidden="true">
+        <div class="tel-pant">
+          <div class="tel-cab"><small>Hoy, 12 visitas</small><b>Mi agenda</b></div>
+          <div class="tel-kpi"><p><small>Cobrado</small><b>$ 184.500</b></p><p><small>Pendiente</small><b>$ 62.000</b></p></div>
+          <div class="tel-fila"><p><b>Rosa Medina</b><small>Cuota 4 de 12</small></p><span class="ok">Pagó</span></div>
+          <div class="tel-fila"><p><b>Julio Ferreyra</b><small>Cuota 7 de 10</small></p><span>Hoy</span></div>
+          <div class="tel-fila"><p><b>Marta Sosa</b><small>Cuota 2 de 6</small></p><span class="mal">12 días</span></div>
+          <div class="tel-boton">Registrar cobro</div>
         </div>
       </div>
-      <div class="phone-glow"></div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ============ MÉTODO ============ -->
-<section class="section process">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="kicker">Método</p>
-      <h2>Cómo encendemos tu operación</h2>
-      <p class="sub">El mismo camino para un sistema de gestión, una app o una campaña: primero entender, después construir.</p>
+  <section class="hora h20" id="h20">
+    <div class="ancho hora-in">
+      <div class="hora-txt">
+        <p class="reloj-n">20:30</p>
+        <h2>Cerrás la caja y la plata coincide.</h2>
+        <p>El sistema ya sabe cuánto tiene que haber. Contás, compara y te muestra la diferencia antes de irte.</p>
+        <a class="enlace" href="https://manuales.prometeo.com.ar/pos/cerrar-caja.pdf" target="_blank" rel="noopener">Mirá cómo se cierra la caja (PDF)</a>
+      </div>
+      <figure class="pantalla">
+        <div class="p-cab"><b>Cierre de caja</b><span>Turno tarde</span></div>
+        <table>
+          <tbody>
+            <tr><td>Apertura</td><td>$ 14.000</td></tr>
+            <tr><td>Ventas en efectivo</td><td>$ 186.500</td></tr>
+            <tr><td>Retiros</td><td>−$ 50.000</td></tr>
+            <tr><td>Tiene que haber</td><td>$ 150.500</td></tr>
+            <tr><td>Contado</td><td>$ 150.500</td></tr>
+          </tbody>
+          <tfoot><tr><td>Diferencia</td><td>$ 0</td></tr></tfoot>
+        </table>
+      </figure>
     </div>
-    <div class="steps">
-      <div class="step reveal"><b class="num">01 — Chispa</b><h3>Escuchamos</h3><p>Conocemos tu negocio, tus números y tus dolores. Definimos juntos qué resolver primero.</p></div>
-      <div class="step reveal"><b class="num">02 — Llama</b><h3>Diseñamos</h3><p>Te mostramos la solución antes de construirla. Sin sorpresas de alcance ni de precio.</p></div>
-      <div class="step reveal"><b class="num">03 — Fuego</b><h3>Lanzamos</h3><p>Ponemos todo en marcha, capacitamos a tu equipo y acompañamos el día a día hasta que fluya.</p></div>
-      <div class="step reveal"><b class="num">04 — Brasa</b><h3>Mejoramos</h3><p>Medimos resultados y seguimos sumando mejoras a medida que tu empresa crece.</p></div>
+  </section>
+
+  <section class="hora h21" id="h21">
+    <div class="ancho hora-in">
+      <div class="hora-txt">
+        <p class="reloj-n">21:15</p>
+        <h2>Mirás cómo te fue, desde tu casa.</h2>
+        <p>Ventas, márgenes, stock y deudores en una pantalla. Y si preferís, el resumen te llega solo por WhatsApp.</p>
+        <a href="#contacto" class="btn btn-g" data-interes="Implementar o mejorar Prometeo ERP">Quiero Prometeo ERP</a>
+      </div>
+      <figure class="noche-fig">
+        <div class="ventas">
+          <p>Ventas de hoy</p><b>$ 402.000</b>
+          <div class="barras" id="barras" role="img" aria-label="Ventas por hora: el pico es a las 13, con 58 mil pesos"></div>
+        </div>
+        <div class="mensaje"><b>Prometeo</b>Cerró Sucursal Centro: $ 402.000 en ventas. Hay 3 productos para reponer.<small>21:15</small></div>
+      </figure>
+    </div>
+    <p class="ancho nota">Las pantallas y los importes son de ejemplo.</p>
+  </section>
+</div>
+
+<!-- ============ ADEMÁS DEL SISTEMA ============ -->
+<section class="ademas" id="ademas">
+  <div class="ancho">
+    <h2>Y todo lo que tu negocio necesita alrededor.</h2>
+    <p class="bajada">Elegí por dónde empezar. Cada solución funciona sola, y juntas multiplican el resultado.</p>
+    <div class="servicios">
+      <a href="#contacto" data-interes="Software a medida"><h3>Software a medida</h3><p>Apps web y móviles hechas para tu forma de trabajar, no al revés.</p></a>
+      <a href="#contacto" data-interes="Campañas de marketing"><h3>Campañas que venden</h3><p>Email y WhatsApp con tu propia base de clientes: segmentación, diseño y métricas de apertura y clics.</p></a>
+      <a href="#contacto" data-interes="Automatizaciones y bots"><h3>Automatizaciones y bots</h3><p>Avisos de pago, recordatorios y reportes que llegan solos.</p></a>
+      <a href="#contacto" data-interes="Tableros y reportes"><h3>Tableros y reportes</h3><p>Tus números del día en una pantalla, para decidir con datos.</p></a>
+      <a href="#contacto" data-interes="Integraciones"><h3>Integraciones</h3><p>Mercado Pago, bancos, ARCA, tiendas online y logística conectados. Se acabó cargar dos veces lo mismo.</p></a>
+      <a href="#contacto" data-interes="Implementar o mejorar Prometeo ERP"><h3>Soporte y migraciones</h3><p>Mesa de ayuda en español, monitoreo, backups y cambios de versión sin perder datos.</p></a>
     </div>
   </div>
 </section>
 
 <!-- ============ CLIENTES ============ -->
-<section class="section" id="casos">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="kicker">Nuestros clientes</p>
-      <h2>Empresas que confían en Prometeo</h2>
-      <p class="sub">Comercios y PyMEs que ya trabajan con nuestras soluciones todos los días.</p>
-    </div>
-    <div class="clients-marquee" id="clientsMarquee" role="region" aria-label="Empresas clientes" tabindex="0">
-    <div class="cases-grid">
-      <article class="case">
-        <div class="case-body">
-          <img class="client-logo" src="assets/impacto-moda-accesorios.jpg" alt="Impacto Moda Accesorios" width="540" height="540" loading="lazy" decoding="async">
-          <span class="case-tag">Moda mayorista · Accesorios</span>
-          <h3>Impacto Moda</h3>
-          <a class="case-link" href="https://www.instagram.com/impactomodaaccesorioss/" target="_blank" rel="noopener noreferrer" aria-label="Ver Instagram de Impacto Moda Accesorios (abre en una pestaña nueva)">Ver en Instagram <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-      <article class="case">
-        <div class="case-body">
-          <img class="client-logo" src="assets/ferreteria-vep.png" alt="Logo de Ferretería VEP" width="540" height="270" loading="lazy" decoding="async">
-          <span class="case-tag">Ferretería</span>
-          <h3>Ferretería VEP</h3>
-        </div>
-      </article>
-      <article class="case">
-        <div class="case-body">
-          <img class="client-logo" src="assets/mix-plast.jpg" alt="Mix-Plast" width="540" height="540" loading="lazy" decoding="async">
-          <span class="case-tag">Bazar · Regalería · Cotillón</span>
-          <h3>Mix-Plast</h3>
-          <a class="case-link" href="https://www.instagram.com/mixplast.barranqueras/" target="_blank" rel="noopener noreferrer" aria-label="Ver Instagram de Mix-Plast (abre en una pestaña nueva)">Ver en Instagram <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-      <article class="case">
-        <div class="case-body">
-          <img class="client-logo" src="assets/dos-estrellas.jpg" alt="Dos Estrellas Marroquinería y Regalería" width="540" height="540" loading="lazy" decoding="async">
-          <span class="case-tag">Marroquinería · Regalería</span>
-          <h3>Dos Estrellas</h3>
-          <a class="case-link" href="https://www.instagram.com/dosestrellasmarroquineria/" target="_blank" rel="noopener noreferrer" aria-label="Ver Instagram de Dos Estrellas (abre en una pestaña nueva)">Ver en Instagram <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-      <article class="case">
-        <div class="case-body">
-          <img class="client-logo" src="assets/full-2-polirrubro.jpg" alt="Full 2 Polirrubro" width="540" height="540" loading="lazy" decoding="async">
-          <span class="case-tag">Polirrubro · Regalería · Bazar</span>
-          <h3>Full 2 Polirrubro</h3>
-          <a class="case-link" href="https://www.instagram.com/full2_polirrubro/" target="_blank" rel="noopener noreferrer" aria-label="Ver Instagram de Full 2 Polirrubro (abre en una pestaña nueva)">Ver en Instagram <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-    </div>
-    </div>
-    <div class="clients-controls"><span>Empresas que nos eligen, todos los días.</span></div>
+<section class="clientes" id="casos">
+  <div class="ancho"><h2>Ya abren todos los días con Prometeo.</h2></div>
+  <ul class="vidriera">
+    <li><a href="https://www.instagram.com/impactomodaaccesorioss/" target="_blank" rel="noopener noreferrer"><img src="assets/impacto-moda-accesorios.jpg" alt="" width="540" height="540" loading="lazy" decoding="async"><b>Impacto Moda</b><span>Moda mayorista y accesorios</span></a></li>
+    <li><div><img src="assets/ferreteria-vep.png" alt="" width="540" height="270" loading="lazy" decoding="async"><b>Ferretería VEP</b><span>Ferretería</span></div></li>
+    <li><a href="https://www.instagram.com/mixplast.barranqueras/" target="_blank" rel="noopener noreferrer"><img src="assets/mix-plast.jpg" alt="" width="540" height="540" loading="lazy" decoding="async"><b>Mix-Plast</b><span>Bazar, regalería y cotillón</span></a></li>
+    <li><a href="https://www.instagram.com/dosestrellasmarroquineria/" target="_blank" rel="noopener noreferrer"><img src="assets/dos-estrellas.jpg" alt="" width="540" height="540" loading="lazy" decoding="async"><b>Dos Estrellas</b><span>Marroquinería y regalería</span></a></li>
+    <li><a href="https://www.instagram.com/full2_polirrubro/" target="_blank" rel="noopener noreferrer"><img src="assets/full-2-polirrubro.jpg" alt="" width="540" height="540" loading="lazy" decoding="async"><b>Full 2 Polirrubro</b><span>Polirrubro, regalería y bazar</span></a></li>
+  </ul>
+</section>
+
+<!-- ============ MÉTODO ============ -->
+<section class="metodo" id="metodo">
+  <div class="ancho">
+    <h2>Cómo encendemos tu operación.</h2>
+    <p class="bajada">El mismo camino para un sistema, una app o una campaña: primero entender, después construir.</p>
+    <ol class="pasos">
+      <li><svg viewBox="0 0 100 130" style="--t:34%"><use href="#llama"/></svg><h3>Chispa: escuchamos</h3><p>Conocemos tu negocio, tus números y tus dolores. Definimos juntos qué resolver primero.</p></li>
+      <li><svg viewBox="0 0 100 130" style="--t:58%"><use href="#llama"/></svg><h3>Llama: diseñamos</h3><p>Te mostramos la solución antes de construirla. Sin sorpresas de alcance ni de precio.</p></li>
+      <li><svg viewBox="0 0 100 130" style="--t:100%"><use href="#llama"/></svg><h3>Fuego: lanzamos</h3><p>Ponemos todo en marcha, capacitamos a tu equipo y acompañamos el día a día.</p></li>
+      <li><svg viewBox="0 0 100 130" style="--t:74%"><use href="#llama"/></svg><h3>Brasa: mejoramos</h3><p>Medimos resultados y seguimos sumando mejoras a medida que tu empresa crece.</p></li>
+    </ol>
   </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="llama" viewBox="0 0 100 130"><g transform="translate(50 128)"><path d="M0 0C-40-10-44-55-18-85-6-98-10-112-4-124 4-112 8-96 14-86 38-56 34-12 0 0Z" fill="#C2410C"/><path d="M0-6C-26-14-28-50-12-74-4-84-7-96-2-106 3-96 6-84 11-76 26-50 22-14 0-6Z" fill="#F76707"/><path d="M0-16C-13-22-14-44-5-60-1-67-3-75 0-82 3-74 5-66 7-60 14-44 11-22 0-16Z" fill="#22B8CF"/><path d="M0-26C-7-30-8-44-3-55 0-60-1-66 0-71 1-65 3-60 4-55 8-44 6-30 0-26Z" fill="#A5EBF5"/></g></symbol></svg>
 </section>
 
 <!-- ============ NOSOTROS ============ -->
-<section class="section whyname" id="nosotros">
-  <div class="container whyname-inner">
-    <img class="whyname-mark reveal" src="assets/prometeo-mark.svg" alt="">
-    <div class="reveal">
-      <p class="kicker">Nosotros</p>
-      <h2>Personas primero, software después.</h2>
-      <div class="whyname-story">
-        <p>En el mito griego, Prometeo tomó el fuego de los dioses y lo entregó a la humanidad. Nosotros hacemos lo mismo con la tecnología: <strong>ponemos en manos de cualquier PyME las herramientas que antes solo tenían las grandes empresas.</strong></p>
-        <p>Somos un equipo argentino de desarrolladores, consultores e ingenieros de datos. Hablamos el idioma de tu negocio, respondemos rápido y nos quedamos después del lanzamiento.</p>
-      </div>
-      <div class="values">
-        <div><b>Cerca</b><small>Atención directa, sin intermediarios ni call center.</small></div>
-        <div><b>Claro</b><small>Alcance y precio definidos antes de empezar.</small></div>
-        <div><b>Para siempre</b><small>Soporte y mejoras mientras tu empresa crezca.</small></div>
-      </div>
+<section class="nosotros" id="nosotros">
+  <div class="ancho nosotros-in">
+    <h2>Personas primero, software después.</h2>
+    <div>
+      <p>En el mito griego, Prometeo tomó el fuego de los dioses y lo entregó a la humanidad. Nosotros hacemos lo mismo con la tecnología: <strong>ponemos en manos de cualquier PyME las herramientas que antes solo tenían las grandes empresas.</strong></p>
+      <p>Somos un equipo argentino de desarrolladores, consultores e ingenieros de datos. Hablamos el idioma de tu negocio, respondemos rápido y nos quedamos después del lanzamiento.</p>
     </div>
+    <dl>
+      <div><dt>Cerca</dt><dd>Atención directa, sin intermediarios ni call center.</dd></div>
+      <div><dt>Claro</dt><dd>Alcance y precio definidos antes de empezar.</dd></div>
+      <div><dt>Para siempre</dt><dd>Soporte y mejoras mientras tu empresa crezca.</dd></div>
+    </dl>
   </div>
 </section>
 
 <!-- ============ CONTACTO ============ -->
-<section class="section cta" id="contacto">
-  <div class="hex-field"></div>
-  <div class="container cta-inner">
-    <div class="reveal">
-      <h2>Contanos qué querés lograr. <em>Nosotros traemos el fuego.</em></h2>
-      <p class="sub">Una charla de 30 minutos, sin compromiso: entendemos tu caso y te decimos qué solución tiene sentido y cuánto cuesta.</p>
-      <ul class="cta-points">
+<section class="contacto" id="contacto">
+  <div class="ancho contacto-in">
+    <div>
+      <h2>Mañana levantás la persiana de nuevo. Hagámoslo más fácil.</h2>
+      <p class="bajada">Una charla de 30 minutos, sin compromiso: entendemos tu caso y te decimos qué solución tiene sentido y cuánto cuesta.</p>
+      <ul class="lista">
         <li>Diagnóstico inicial sin cargo</li>
         <li>Propuesta con alcance y precio cerrados</li>
         <li>Respuesta en menos de 24 hs</li>
       </ul>
     </div>
-    <form class="demo-form reveal" id="demoForm" action="https://api.web3forms.com/submit" method="POST">
+    <form class="formulario" id="demoForm" action="https://api.web3forms.com/submit" method="POST">
       <h3>Hablemos</h3>
       <input type="hidden" name="access_key" value="__WEB3FORMS_KEY__">
       <input type="hidden" name="subject" value="Nuevo contacto — prometeo.com.ar">
@@ -325,7 +421,7 @@
           <option>Todavía no sé, quiero asesoramiento</option>
         </select>
       </div>
-      <button type="submit" class="btn btn-fire" id="formSubmit">Enviar</button>
+      <button type="submit" class="btn btn-g" id="formSubmit">Enviar</button>
       <p class="form-err" id="formErr" role="alert">No pudimos enviar tu mensaje. Escribinos a <a href="mailto:alexis.medn@gmail.com">alexis.medn@gmail.com</a> y lo resolvemos.</p>
       <div class="form-ok" id="formOk" role="status">
         <b>¡Listo! Recibimos tu mensaje.</b>
@@ -333,34 +429,21 @@
       </div>
     </form>
   </div>
+  <svg class="calle de-noche" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><use href="#calle"/></svg>
 </section>
+</main>
 
-<footer class="footer">
-  <div class="container footer-grid">
+<footer class="pie">
+  <div class="ancho pie-in">
     <div>
-      <a class="logo" href="#inicio"><img src="assets/prometeo-mark.svg" alt=""><span>Prometeo</span></a>
-      <p class="footer-tag">Tecnología para hacer crecer tu negocio. Hecho en Argentina.</p>
+      <a class="logo" href="#inicio"><img src="assets/prometeo-mark.svg" alt="" width="38" height="38"><span>Prometeo</span></a>
+      <p>Tecnología para hacer crecer tu negocio. Hecho en Argentina.</p>
     </div>
-    <nav>
-      <b>Soluciones</b>
-      <a href="#soluciones">Prometeo ERP</a>
-      <a href="#soluciones">Software a medida</a>
-      <a href="#soluciones">Campañas de marketing</a>
-      <a href="#soluciones">Automatizaciones</a>
+    <nav aria-label="Pie de página">
+      <a href="#soluciones">Prometeo ERP</a><a href="#cobraya">CobraYa</a><a href="#ademas">Más soluciones</a><a href="#casos">Clientes</a><a href="#nosotros">Nosotros</a><a href="https://manuales.prometeo.com.ar" target="_blank" rel="noopener">Manuales</a><a href="#contacto">Contacto</a>
     </nav>
-    <nav>
-      <b>Productos</b>
-      <a href="#cobraya">CobraYa</a>
-      <a href="https://manuales.prometeo.com.ar" target="_blank" rel="noopener">Manuales</a>
-    </nav>
-    <nav>
-      <b>Empresa</b>
-      <a href="#casos">Clientes</a>
-      <a href="#nosotros">Nosotros</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
+    <small>© <span id="anio">2026</span> Prometeo, Argentina</small>
   </div>
-  <div class="container footer-bottom"><small>© <span id="anio">2026</span> Prometeo · Argentina</small></div>
 </footer>
 
 <script src="js/site.js"></script>
