@@ -11,12 +11,24 @@
   // Menú móvil
   var burger = document.getElementById('navBurger');
   var links = document.getElementById('navLinks');
+  function setMenu(open) {
+    links.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+  }
   burger.addEventListener('click', function () {
-    links.classList.toggle('open');
+    setMenu(!links.classList.contains('open'));
   });
   links.addEventListener('click', function (e) {
-    if (e.target.tagName === 'A') links.classList.remove('open');
+    if (e.target.tagName === 'A') setMenu(false);
   });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && links.classList.contains('open')) {
+      setMenu(false);
+      burger.focus();
+    }
+  });
+
+  document.getElementById('anio').textContent = new Date().getFullYear();
 
   // Aparición al scrollear — IO con respaldo por scroll (nunca dejar contenido oculto)
   var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
