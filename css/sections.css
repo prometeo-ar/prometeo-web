@@ -70,7 +70,7 @@
 .ps-kpi div{border-radius:16px;padding:12px;color:#fff;background:linear-gradient(135deg,#7c5cff,#4f7cff);}
 .ps-kpi div+div{background:#fff;color:#1d1b2e;border:1px solid #ebe8f7;}
 .ps-kpi small{font-size:11px;opacity:.8;}
-.ps-kpi b{display:block;font-family:var(--font-display);font-size:16px;font-weight:700;}
+.ps-kpi b{display:block;font-family:var(--font-display);font-size:16px;font-weight:700;white-space:nowrap;}
 .ps-row{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #ebe8f7;border-radius:16px;padding:10px;}
 .ps-row div{flex:1;min-width:0;}
 .ps-row b{display:block;font-size:13px;font-weight:700;}
@@ -195,5 +195,7 @@
   .fc-1{left:0;top:0;}.fc-2{right:0;}.fc-3{left:0;}
   .float-card{padding:10px 12px;}
   .phone{width:260px;}
+  .ps-kpi div{padding:12px 10px;}
+  .ps-kpi b{font-size:15px;}
   .trust-inner{gap:12px;padding:18px 16px;}
 }
